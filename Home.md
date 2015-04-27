@@ -1,7 +1,7 @@
 ## Basic convention
 Một số quy tắc code cơ bản:
-- Mỗi chức năng mà liên quan tới 1 bảng thì để riêng vào 1 `Controller`. VD: bảng Contact thì vào `ContactController`.
-- Trong mỗi controller có 5 thao tác chính tương ứng với 5 cái tên hàm Action:
+- Mỗi chức năng mà liên quan tới 1 bảng thì để riêng vào 1 `Controller`. VD: bảng `Contact` thì vào `ContactController`.
+- Trong mỗi `Controller` có 5 thao tác chính tương ứng với 5 cái tên hàm Action:
  + `Index`: trang đập vào mắt người dùng khi click chọn chức năng.
  + `Select`: chức năng lấy dữ liệu từ CSDL.
  + `Update`: chức năng thay đổi dữ liệu trên CSDL.
